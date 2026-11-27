@@ -21,9 +21,9 @@ affiliations:
     index: 2
 date: 13 November 2026
 cito-bibliography: paper.bib
-event: BH26EU
+event: BioHackEU26
 biohackathon_name: "BioHackathon Europe 2026"
-biohackathon_url:   "https://biohackathon-europe.org/"
+biohackathon_url: "https://biohackathon-europe.org/"
 biohackathon_location: "Barcelona, Spain, 2026"
 group: Project 8
 # URL to project git repo --- should contain the actual paper.md:
